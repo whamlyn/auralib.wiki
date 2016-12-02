@@ -4,5 +4,7 @@ Welcome to the auralib wiki!
 
 That said, **_auralib_** has been used quite extensively in a production geoscience environment and it can certainly be employed to assist with general problem solving. It has been written entirely in Python and makes extensive use of the NumPy, SciPy, and Matplotlib packages.
 
+###Contents
+Synthetic Modelling: <https://github.com/whamlyn/auralib/wiki/Synthetic-Modelling>
 Wes Hamlyn  
 1-Dec-2016
